@@ -1,14 +1,24 @@
 
 .botao {
-  background-color: #1e3a5f;
-  color: white;
-  padding: 10px 20px;
-  border: none;
-  border-radius: 6px;
-  font-size: 16px;
-  cursor: pointer;
-  margin: 5px;
+    background: linear-gradient(135deg, #27834b, #16a34a);
+    color: rgb(1, 73, 40);
+    padding: 11px 22px;
+    border: none;
+    border-radius: 9px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    margin: 5px;
+    box-shadow: 0 3px 8px rgba(140, 173, 153, 0.18);
+    transition: 0.3s;
 }
+
 .botao:hover {
-  background-color: #2d5685;
+    background: linear-gradient(135deg, #00c24e, #219e51);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 12px rgba(26, 196, 94, 0.849);
+}
+
+.botao:active {
+    transform: scale(0.97);
 }

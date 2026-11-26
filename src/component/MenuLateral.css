@@ -1,11 +1,11 @@
 .menu-lateral {
   width: 220px;
   min-height: 300px;
-  background-color: #cadaf2;
+  background-color: #97ffd4;
   padding: 20px;
 }
 .menu-lateral h2 {
-  color: #1e3a5f;
+  color: #075f0f;
   font-size: 20px;
 }
 .menu-lateral ul {
@@ -17,7 +17,7 @@
 }
 .menu-lateral a {
   text-decoration: none;
-  color: #333;
+  color: #075f0f ;
   font-size: 16px;
 }
 .menu-lateral a:hover {
@@ -27,12 +27,12 @@
     width: 100%;
     padding: 10px;
     margin-top: 20px;
-    background-color: #dc3545;
-    color: white;
+    background-color: #3b771f;
+    color: rgb(2, 255, 14);
     border: none;
     border-radius: 5px;
     cursor: pointer;
 }
 .menu-lateral button:hover {
-    background-color: #b02a37;
+    background-color: #02411b;
 }

@@ -1,5 +1,5 @@
 
-import Cabecalho from './Cabecalho'
+import Cabecalho from './cabecalho'
 import MenuLateral from './MenuLateral'
 import './PaginaLayout.css'
 function PaginaLayout({ children }) {

@@ -1,43 +1,85 @@
+
 .pagina-professores {
-  padding: 24px;
+    padding: 24px;
+    background-color: rgb(119, 219, 110);
 }
 
 .cabecalho-professores {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  margin-bottom: 24px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 24px;
+    gap: 16px;
+    background-color: rgb(119, 219, 110);
 }
+
 .cabecalho-professores h1 {
-  font-size: 28px;
-  color: #5b3f8c;
+    font-size: 28px;
+    color: #1c5f02;
+    background-color: rgb(119, 219, 110);
 }
+
+.botao-novo-professor {
+    background-color: #028618;
+    color: rgb(231, 236, 231);
+    border: none;
+    padding: 12px 18px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
 .tabela-professores {
-  width: 100%;
-  border-collapse: collapse;
-  background-color: #f8f5ff;
+    width: 100%;
+    border-collapse: collapse;
+    background-color: rgb(119, 219, 110);
 }
+
 .tabela-professores th,
 .tabela-professores td {
-  padding: 14px;
-  text-align: left;
-  border-bottom: 1px solid #ded3f2;
+    padding: 14px;
+    text-align: left;
+    border-bottom: 1px solid #000000;
 }
+
 .tabela-professores th {
-  background-color: #e8def8;
-  color: #49316f;
+    background-color: rgb(119, 219, 110);
 }
-.tabela-professores tbody tr:hover {
-  background-color: #eee6fa;
+
+.botao-acao {
+    padding: 7px 12px;
+    margin-right: 8px;
+    border: none;
+    border-radius: 4px;
+    background-color: #2d6408;
+    color: white;
+    cursor: pointer;
+}
+.botao-excluir {
+    background-color: #272c27;
 }
 @media (max-width: 600px) {
-  .cabecalho-professores {
-    align-items: flex-start;
+    .cabecalho-professores {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+    .tabela-professores th,
+    .tabela-professores td {
+        padding: 8px;
+        font-size: 13px;
+    }
+}
+.formulario-professor {
+    background-color: rgb(119, 219, 110);
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    display: flex;
     flex-direction: column;
-  }
-  .tabela-professores th,
-  .tabela-professores td {
-    padding: 8px;
-    font-size: 13px;
-  }
+    gap: 12px;
+}
+
+.formulario-professor input {
+    padding: 12px;
+    border: 1px solid #006bcf;
+    border-radius: 6px;
 }

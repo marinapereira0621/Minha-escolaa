@@ -1,0 +1,154 @@
+
+/* FUNDO DA PÁGINA INTEIRA */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: linear-gradient(
+        135deg,
+        #74c69d,
+        #95d5b2,
+        #b7e4c7,
+        #52b788
+    );
+    background-attachment: fixed;
+}
+
+/* ÁREA PRINCIPAL */
+.layout {
+    min-height: 100vh;
+    background: linear-gradient(
+        135deg,
+        #74c69d,
+        #95d5b2,
+        #b7e4c7,
+        #52b788
+    );
+}
+
+/* CONTEÚDO */
+.layout .conteudo {
+    flex: 1;
+    min-height: 100vh;
+    padding: 25px;
+    background: linear-gradient(
+        135deg,
+        #95d5b2,
+        #b7e4c7,
+        #74c69d
+    );
+}
+
+/* PÁGINA */
+.pagina-novo-aluno {
+    max-width: 760px;
+    margin: 45px auto;
+    padding: 30px;
+}
+
+/* TÍTULO */
+.pagina-novo-aluno h1 {
+    color: #174d32;
+    font-size: 33px;
+    font-weight: 700;
+    margin-bottom: 28px;
+}
+
+/* CARTÃO DO FORMULÁRIO */
+.pagina-novo-aluno form {
+    background: #ffffff;
+    padding: 38px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(20, 83, 45, 0.18);
+    border: 1px solid #e0f0e5;
+
+    display: grid;
+    grid-template-columns: auto auto;
+    gap: 22px;
+}
+
+/* CAMPOS */
+.campo-formulario {
+    grid-column: 1 / -1;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.campo-formulario label {
+    color: #285c3b;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+/* INPUTS */
+.campo-formulario input {
+    width: 100%;
+    box-sizing: border-box;
+    padding: 14px;
+    border: 1px solid #b8d8c0;
+    border-radius: 10px;
+    background: #f8fcf9;
+    color: #244b31;
+    font-size: 15px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.campo-formulario input:focus {
+    border-color: #40916c;
+    box-shadow: 0 0 0 4px rgba(64, 145, 108, 0.15);
+    background: #ffffff;
+}
+
+/* BOTÕES */
+.pagina-novo-aluno form button {
+    justify-self: start;
+    min-width: 125px;
+    padding: 13px 25px;
+    border: none;
+    border-radius: 10px;
+    background: #2d7a4b;
+    color: white;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.pagina-novo-aluno form button:hover {
+    background: #1b5e38;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 12px rgba(27, 94, 56, 0.2);
+}
+
+/* BOTÃO VOLTAR */
+.pagina-novo-aluno form button:last-child {
+    background: #d9eee0;
+    color: #245b38;
+    border: 1px solid #b8d8c0;
+}
+
+.pagina-novo-aluno form button:last-child:hover {
+    background: #c1e3cc;
+}
+
+/* CELULAR */
+@media (max-width: 700px) {
+    .layout .conteudo {
+        padding: 12px;
+    }
+
+    .pagina-novo-aluno {
+        margin: 20px auto;
+        padding: 12px;
+    }
+
+    .pagina-novo-aluno h1 {
+        font-size: 27px;
+    }
+
+    .pagina-novo-aluno form {
+        padding: 23px;
+        gap: 17px;
+    }
+}

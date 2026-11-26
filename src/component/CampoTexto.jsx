@@ -1,10 +1,17 @@
+
 import './CampoTexto.css'
-function CampoTexto({ label, tipo }) {
-return (
-    <div className="campo-texto">
-    <label>{label}</label>
-    <input type={tipo} />
-    </div> 
+
+function CampoTexto({ label, tipo, value, onChange }) {
+    return (
+        <div className="campo-texto">
+            <label>{label}</label>
+            <input
+                type={tipo}
+                value={value}
+                onChange={onChange}
+            />
+        </div>
     )
 }
+
 export default CampoTexto
